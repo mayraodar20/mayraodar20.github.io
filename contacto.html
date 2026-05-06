@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tech Zone</title>
+
+  <link rel="shortcut icon" href="img/TechZone.jpeg" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap" rel="stylesheet">
+</head>
+<body class="page-index">
+
+<header id="header">
+    <div class="header-banner"></div>
+    <div class="header-top">
+      <div class="container header-wrapper">
+
+        <div class="header-logo">
+          <a href="prueba.html">
+            <img src="img/TechZone.jpeg" alt="TechZone" class="logo">
+          </a>
+        </div>
+
+        <div class="header-search">
+          <form action="" method="get" class="search-form">
+            <input name="s" type="text" placeholder="Búsqueda en catálogo">
+            <button class="btn-search" type="submit">Buscar</button>
+          </form>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">
+          <span></span><span></span><span></span>
+      </button>
+      
+      <nav class="header-menu" id="navMenu">
+        <ul>
+            <li><a href="prueba.html">INICIO</a></li>
+            <li class="submenu">
+                <a href="#">PRODUCTOS ▾</a>
+                <ul class="dropdown">
+                    <li><a href="#">MONITORES</a></li>
+                    <li><a href="#">PERIFÉRICOS</a></li>
+                </ul>
+            </li>
+            <li><a href="ofertas.html" class="cta">OFERTAS</a></li>
+            <li><a href="#footer">CONTÁCTANOS</a></li>
+            <!-- CARRITO EN EL MENÚ -->
+            <li class="cart-menu-item">
+                <button class="cart-toggle" id="cartToggle">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+      </div>
+    </div>
+  </header>
+
+<main id="page" class="container">
+  <!-- FORMULARIO -->
+  <section class="contact-section">
+    <div class="container">
+      <h2 class="section-title"><center>Contáctanos</center></h2>
+
+      <form class="contact-form" id="contactForm">
+
+        <div class="form-group">
+          <label>Nombre Completo *</label>
+          <input type="text" id="nombre" required
+                 pattern="^[A-Za-zÁÉÍÓÚáéíóúñÑ\s]{2,}$"
+                 title="Solo letras y espacios (mínimo 2 caracteres)">
+          <span class="error-message" id="nombreError"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Correo Electrónico *</label>
+          <input type="email" id="email" required
+                 pattern="[^\s@]+@[^\s@]+\.[^\s@]+"
+                 title="Formato de email válido (ejemplo: usuario@dominio.com)">
+          <span class="error-message" id="emailError"></span>
+        </div>
+
+        <div class="form-group">
+          <label>Teléfono</label>
+          <input type="tel" id="telefono"
+                 pattern="[\d\s\-\+\(\)]{7,20}"
+                 title="Solo números, espacios, +, -, ( y ) (mínimo 8 dígitos)">
+          <span class="error-message" id="telefonoError"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="asunto">Asunto *</label>
+          <select id="asunto" required>
+            <option value="">Selecciona un asunto</option>
+            <option value="consulta">Consulta</option>
+            <option value="soporte">Soporte Técnico</option>
+            <option value="ventas">Ventas</option>
+            <option value="garantia">Garantía</option>
+          </select>
+          <span class="error-message" id="asuntoError"></span>
+        </div>
+        
+        <div class="form-group">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" maxlength="1500" minlength="10" required></textarea>
+          <div class="char-counter"><span id="charCount">0</span>/1500</div>
+          <span class="error-message" id="mensajeError"></span>
+        </div>
+        
+        <!-- CHECKBOX CORREGIDO -->
+        <div class="form-group privacy-checkbox">
+          <input type="checkbox" id="privacidad" required>
+          <label for="privacidad">Acepto la política de privacidad *</label>
+          <span class="error-message" id="privacidadError"></span>
+        </div>
+        
+        <!-- BOTÓN CENTRADO -->
+        <div class="form-submit-center">
+          <button type="submit" class="submit-btn">Enviar Mensaje</button>
+        </div>
+
+        <div id="formSuccess" class="success-message" style="display:none;">
+          ¡Mensaje enviado correctamente!
+        </div>
+
+      </form>
+
+    </div>
+  </section>
+  
+  <!-- BOTÓN REGRESAR CENTRADO -->
+  <div class="back-button-center">
+    <a href="prueba.html" class="contactar-btn">← Volver al Inicio</a>
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer id="footer" class="footer">
+  <div class="container footer-content">
+
+    <div class="footer-section">
+      <h4>Síguenos</h4>
+      <ul class="social-links">
+        <li><a href="https://web.facebook.com/profile.php?id=61582522042528" target="_blank" rel="noopener noreferrer"><img src="img/facebook.png" height="28" alt="Facebook"></a></li>
+        <li><a href="https://www.instagram.com/TechZone" target="_blank" rel="noopener noreferrer"><img src="img/instagram.png" height="28" alt="Instagram"></a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contáctanos</h4>
+      <p><strong>Celular:</strong> 956 231 795</p>
+      <p><strong>Email:</strong> <a href="mailto:techzoneshop@gmail.com">techzoneshop@gmail.com</a></p>
+      <p><strong>Dirección:</strong> Polvos Azules, Chiclayo</p>
+    </div>
+    
+    <div class="footer-section map">
+      <h4>Ubicación</h4>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15600.073713771135!2d-79.843!3d-6.771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904ce7f8801c2c5f%3A0x8e03b05421eafad!2sChiclayo!5e0!3m2!1ses!2spe!4v1696372600000!5m2!1ses!2spe" 
+        width="100%" 
+        height="150" 
+        style="border:0; border-radius:8px;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="footer-bottom-btn">
+      <a href="contacto.html" class="contactar-btn">CONTACTAR</a>
+    </div>
+    
+    <p class="footer-copy"><center>Copyright © 2025 TECH ZONE. Todos los derechos reservados.</center></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

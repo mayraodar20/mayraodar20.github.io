@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Tech Zone - Monitores Gaming">
+  <title>Tech Zone - Monitores</title>
+
+  <link rel="shortcut icon" href="img/TechZone.jpeg" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700&display=swap" rel="stylesheet">
+</head>
+<body class="page-monitores">
+
+  <header id="header">
+    <div class="header-banner"></div>
+    <div class="header-top">
+      <div class="container header-wrapper">
+
+        <div class="header-logo">
+          <a href="prueba.html">
+            <img src="img/TechZone.jpeg" alt="TechZone" class="logo">
+          </a>
+        </div>
+
+        <div class="header-search">
+          <form action="" method="get" class="search-form">
+            <input name="s" type="text" placeholder="Búsqueda en catálogo" aria-label="Buscar">
+            <button class="btn-search" type="submit">Buscar</button>
+          </form>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="header-menu" id="navMenu">
+          <ul>
+            <li><a href="prueba.html">INICIO</a></li>
+            <li class="submenu">
+              <a href="#">PRODUCTOS ▾</a>
+              <ul class="dropdown">
+                <li><a href="monitores.html">MONITORES</a></li>
+                <li><a href="perifericos.html">PERIFÉRICOS</a></li>
+              </ul>
+            </li>
+            <li><a href="ofertas.html">OFERTAS</a></li>
+            <li><a href="#footer">CONTÁCTANOS</a></li>
+            <!-- Botón de usuario -->
+            <li class="user-menu-item" id="userMenuItem">
+              <button class="user-toggle" id="userToggle">
+                <span class="user-icon">👤</span>
+              </button>
+            </li>
+            <!-- Carrito -->
+            <li class="cart-menu-item">
+              <button class="cart-toggle" id="cartToggle">
+                <span class="cart-icon">🛒</span>
+                <span class="cart-count">0</span>
+              </button>
+            </li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <main id="page" class="container">
+    <!-- SECCIÓN MONITORES -->
+    <section class="special-offers">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">🖥️ Monitores Gaming</h2>
+        </div>
+        
+        <div class="products-grid">
+          <!-- Monitor 1 -->
+          <article class="product-card offer-card" data-id-product="101">
+            <div class="offer-badge">-15%</div>
+            <div class="product-image">
+              <img src="img/Monitor1.jpeg" alt="Monitor Gaming 24\" 144Hz">
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">MONITOR GAMING 24" 144Hz 1ms</h3>
+              <div class="product-price">
+                <span class="old-price">$189.99</span>
+                <span class="new-price">$161.49</span>
+              </div>
+              <div class="product-meta">Stock: 15 • FreeSync • HDMI/DP</div>
+              <button class="add-to-cart" data-price="161.49">🛒 Agregar al Carrito</button>
+              <button class="add-to-wishlist" data-id="39" data-name="THERMALRIGHT TROFEO VISION LCD 6.86" data-price="59.00" data-image="img/TrofeoVision.jpg">❤️ Lista de Deseos</button>
+            </div>
+          </article>
+
+          <!-- Monitor 2 -->
+          <article class="product-card offer-card" data-id-product="102">
+            <div class="offer-badge">-15%</div>
+            <div class="product-image">
+              <img src="img/Monitor2.jpeg" alt="Monitor Curvo 27\" 144Hz">
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">MONITOR CURVO 27" QHD 165Hz</h3>
+              <div class="product-price">
+                <span class="old-price">$299.99</span>
+                <span class="new-price">$239.99</span>
+              </div>
+              <div class="product-meta">Stock: 8 • 1500R • HDR</div>
+              <button class="add-to-cart" data-price="239.99">🛒 Agregar al Carrito</button>
+              <button class="add-to-wishlist" data-id="39" data-name="THERMALRIGHT TROFEO VISION LCD 6.86" data-price="59.00" data-image="img/TrofeoVision.jpg">❤️ Lista de Deseos</button>
+            </div>
+          </article>
+
+          <!-- Monitor 3 -->
+          <article class="product-card offer-card" data-id-product="103">
+            <div class="offer-badge">Nuevo</div>
+            <div class="product-image">
+              <img src="img/Monitor3.jpeg" alt="Monitor 4K 32\"">
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">MONITOR 4K UHD 32" 144Hz</h3>
+              <div class="product-price">
+                <span class="new-price">$449.99</span>
+              </div>
+              <div class="product-meta">Stock: 6 • IPS • G-Sync</div>
+              <button class="add-to-cart" data-price="449.99">🛒 Agregar al Carrito</button>
+              <button class="add-to-wishlist" data-id="39" data-name="THERMALRIGHT TROFEO VISION LCD 6.86" data-price="59.00" data-image="img/TrofeoVision.jpg">❤️ Lista de Deseos</button>
+            </div>
+          </article>
+
+          <!-- Monitor 4 -->
+          <article class="product-card offer-card" data-id-product="104">
+            <div class="offer-badge">-10%</div>
+            <div class="product-image">
+              <img src="img/Monitor2.jpeg" alt="Monitor UltraWide 34\"">
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">MONITOR ULTRAWIDE 34" 1440p</h3>
+              <div class="product-price">
+                <span class="old-price">$399.99</span>
+                <span class="new-price">$359.99</span>
+              </div>
+              <div class="product-meta">Stock: 4 • 21:9 • 144Hz</div>
+              <button class="add-to-cart" data-price="359.99">🛒 Agregar al Carrito</button>
+              <button class="add-to-wishlist" data-id="39" data-name="THERMALRIGHT TROFEO VISION LCD 6.86" data-price="59.00" data-image="img/TrofeoVision.jpg">❤️ Lista de Deseos</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTÓN REGRESAR -->
+    <div class="back-button-center">
+      <a href="prueba.html" class="contactar-btn" >← Volver al Inicio</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer">
+    <div class="container footer-content">
+      <div class="footer-section">
+        <h4>Síguenos</h4>
+        <ul class="social-links">
+          <li><a href="#"><img src="img/facebook.png" height="28" alt="Facebook"></a></li>
+          <li><a href="#"><img src="img/instagram.png" height="28" alt="Instagram"></a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Contáctanos</h4>
+        <p><strong>Celular:</strong> 956 231 795</p>
+        <p><strong>Email:</strong> <a href="mailto:techzoneshop@gmail.com">techzoneshop@gmail.com</a></p>
+        <p><strong>Dirección:</strong> Polvos Azules, Chiclayo</p>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Horario</h4>
+        <p>Lunes a Viernes: 9am - 8pm</p>
+        <p>Sábados: 10am - 6pm</p>
+        <p>Domingos: 10am - 2pm</p>
+      </div>
+      
+      <div class="footer-section map">
+        <h4>Ubicación</h4>
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15600.073713771135!2d-79.843!3d-6.771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904ce7f8801c2c5f%3A0x8e03b05421eafad!2sChiclayo!5e0!3m2!1ses!2spe!4v1696372600000!5m2!1ses!2spe" 
+          width="100%" 
+          height="150" 
+          style="border:0; border-radius:8px;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+    
+    
+    
+    <p class="footer-copy">Copyright © 2025 TECH ZONE. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- BOTÓN DE CHAT FLOTANTE -->
+  <button class="chat-float" id="chatFloat" aria-label="Abrir chat de soporte">
+    <span class="chat-icon">💬</span>
+    <span class="chat-text">Soporte</span>
+  </button>
+
+  <!-- VENTANA DE CHAT -->
+  <div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <span class="chat-avatar">🛠️</span>
+        <div>
+          <h3>Soporte Tech Zone</h3>
+          <p class="chat-status"><span class="status-dot online"></span> En línea</p>
+        </div>
+      </div>
+      <button class="close-chat" id="closeChat" aria-label="Cerrar chat">&times;</button>
+    </div>
+    
+    <div class="chat-body">
+      <div class="chat-messages" id="chatMessages">
+        <div class="message received">
+          <div class="message-content">
+            <p>¡Hola! Soy Alex de Tech Zone. ¿En qué puedo ayudarte hoy?</p>
+          </div>
+          <div class="message-time">Ahora</div>
+        </div>
+      </div>
+      
+      <div class="quick-replies">
+        <button class="quick-reply" data-message="Tengo problemas con mi pedido">📦 Problemas con pedido</button>
+        <button class="quick-reply" data-message="Necesito información de un producto">❓ Información de producto</button>
+        <button class="quick-reply" data-message="Quiero hacer una devolución">🔄 Solicitar devolución</button>
+        <button class="quick-reply" data-message="Necesito soporte técnico">🔧 Soporte técnico</button>
+      </div>
+      
+      <div class="chat-input-area">
+        <input type="text" id="chatMessage" placeholder="Escribe tu mensaje..." maxlength="500">
+        <button id="sendMessage" aria-label="Enviar mensaje">➤</button>
+      </div>
+    </div>
+    
+    <div class="chat-footer">
+      <p>💬 También puedes contactarnos por <a href="https://wa.me/51950424881" target="_blank">WhatsApp</a></p>
+    </div>
+  </div>
+
+  <div class="chat-overlay" id="chatOverlay"></div>
+
+  <!-- MODAL DE USUARIO (REGISTRO/LOGIN/CUENTA) -->
+  <div class="user-modal" id="userModal">
+    <div class="user-modal-content">
+      <div class="user-modal-header">
+        <button class="close-user-modal" id="closeUserModal">&times;</button>
+        <h2 id="userModalTitle">Mi Cuenta</h2>
+      </div>
+      
+      <div class="user-modal-body">
+        <div class="user-screen" id="loginScreen">
+          <form id="loginForm">
+            <div class="form-group">
+              <label for="loginEmail">Correo Electrónico</label>
+              <input type="email" id="loginEmail" required>
+            </div>
+            <div class="form-group">
+              <label for="loginPassword">Contraseña</label>
+              <input type="password" id="loginPassword" required>
+            </div>
+            <div class="form-options">
+              <label class="remember-me">
+                <input type="checkbox" id="rememberMe">
+                <span>Recordarme</span>
+              </label>
+              <a href="#" class="forgot-password" id="forgotPassword">¿Olvidaste tu contraseña?</a>
+            </div>
+            <button type="submit" class="btn-primary">Iniciar Sesión</button>
+          </form>
+          <div class="form-footer">
+            <p>¿No tienes cuenta? <a href="#" id="goToRegister">Regístrate aquí</a></p>
+          </div>
+        </div>
+        
+        <div class="user-screen" id="registerScreen" style="display: none;">
+          <form id="registerForm">
+            <div class="form-group">
+              <label for="registerName">Nombre Completo *</label>
+              <input type="text" id="registerName" required>
+            </div>
+            <div class="form-group">
+              <label for="registerEmail">Correo Electrónico *</label>
+              <input type="email" id="registerEmail" required>
+            </div>
+            <div class="form-group">
+              <label for="registerPhone">Teléfono</label>
+              <input type="tel" id="registerPhone">
+            </div>
+            <div class="form-group">
+              <label for="registerPassword">Contraseña *</label>
+              <input type="password" id="registerPassword" required minlength="6">
+            </div>
+            <div class="form-group">
+              <label for="registerConfirmPassword">Confirmar Contraseña *</label>
+              <input type="password" id="registerConfirmPassword" required>
+            </div>
+            <div class="form-group privacy-checkbox">
+              <input type="checkbox" id="registerPrivacy" required>
+              <label for="registerPrivacy">Acepto los términos y condiciones *</label>
+            </div>
+            <button type="submit" class="btn-primary">Crear Cuenta</button>
+          </form>
+          <div class="form-footer">
+            <p>¿Ya tienes cuenta? <a href="#" id="goToLogin">Inicia sesión aquí</a></p>
+          </div>
+        </div>
+        
+        <div class="user-screen" id="accountScreen" style="display: none;">
+          <div class="account-header">
+            <div class="account-avatar">👤</div>
+            <div class="account-info">
+              <h3 id="accountUserName">Usuario</h3>
+              <p id="accountUserEmail">email@ejemplo.com</p>
+            </div>
+          </div>
+          
+          <div class="account-menu">
+            <a href="#" class="account-menu-item" id="viewProfile">
+              <span>📋</span>
+              <span>Mi Perfil</span>
+            </a>
+            <a href="#" class="account-menu-item" id="viewOrders">
+              <span>📦</span>
+              <span>Mis Pedidos</span>
+              <span class="badge" id="ordersCount">0</span>
+            </a>
+            <a href="#" class="account-menu-item" id="viewWishlist">
+              <span>❤️</span>
+              <span>Lista de Deseos</span>
+              <span class="badge" id="wishlistCount">0</span>
+            </a>
+            <button class="account-menu-item logout-btn" id="logoutBtn">
+              <span>🚪</span>
+              <span>Cerrar Sesión</span>
+            </button>
+          </div>
+        </div>
+        
+        <div class="user-screen" id="profileScreen" style="display: none;">
+          <div class="screen-header">
+            <button class="back-btn" data-screen="accountScreen">← Volver</button>
+            <h3>Mi Perfil</h3>
+          </div>
+          <form id="profileForm">
+            <div class="form-group">
+              <label for="profileName">Nombre Completo</label>
+              <input type="text" id="profileName">
+            </div>
+            <div class="form-group">
+              <label for="profileEmail">Correo Electrónico</label>
+              <input type="email" id="profileEmail" disabled>
+            </div>
+            <div class="form-group">
+              <label for="profilePhone">Teléfono</label>
+              <input type="tel" id="profilePhone">
+            </div>
+            <button type="submit" class="btn-primary">Guardar Cambios</button>
+          </form>
+        </div>
+        
+        <div class="user-screen" id="ordersScreen" style="display: none;">
+          <div class="screen-header">
+            <button class="back-btn" data-screen="accountScreen">← Volver</button>
+            <h3>Mis Pedidos</h3>
+          </div>
+          <div class="orders-list" id="ordersList">
+            <div class="empty-state">
+              <p>No has realizado ningún pedido aún</p>
+              <a href="prueba.html" class="btn-secondary">Ver Productos</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="user-screen" id="wishlistScreen" style="display: none;">
+          <div class="screen-header">
+            <button class="back-btn" data-screen="accountScreen">← Volver</button>
+            <h3>Mi Lista de Deseos</h3>
+          </div>
+          <div class="wishlist-items" id="wishlistItems">
+            <div class="empty-state">
+              <p>Tu lista de deseos está vacía</p>
+              <a href="prueba.html" class="btn-secondary">Explorar Productos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="user-modal-overlay" id="userModalOverlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
